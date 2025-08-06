@@ -28,7 +28,6 @@ type NotesClientProps = {
 export default function NotesClient({firstData}: NotesClientProps) {
 	const [search, setSearch] = useState('');
 	const [page, setPage] = useState(1);
-	
 	const [modalIsOpen, setModalIsOpen] = useState(false)
 
   const { data, isLoading, isError, isSuccess } = useQuery({
